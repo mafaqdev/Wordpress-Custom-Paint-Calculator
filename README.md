@@ -4,7 +4,7 @@ A popup paint calculator for an ecommerce website built with WordPress and WP Ba
 
 ## Demo
 
-(video here)
+https://github.com/user-attachments/assets/c4f1c25c-da44-4ea0-912e-c0a19a00bdab
 
 ## Features
 
