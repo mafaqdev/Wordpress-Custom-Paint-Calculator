@@ -21,8 +21,8 @@ https://github.com/user-attachments/assets/c4f1c25c-da44-4ea0-912e-c0a19a00bdab
 
 ## Setup
 
-1. Add the code from `functions_paint_calculator.php` to your child theme `functions.php` (skip the opening PHP tag).
-2. Add the code from `footer_paint_calculator.php` to `footer.php`, before the closing body tag.
+1. Add the code from `functions_paint_calculator.php` to your child theme `functions.php`.
+2. Add the code from `footer_paint_calculator.php` to `footer.php`.
 3. Add a button or link pointing to `#paintcalculator` to open the popup.
 
 ## Author
