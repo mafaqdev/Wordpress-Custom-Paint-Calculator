@@ -6,6 +6,10 @@ A popup paint calculator for an ecommerce website built with WordPress and WP Ba
 
 https://github.com/user-attachments/assets/c4f1c25c-da44-4ea0-912e-c0a19a00bdab
 
+## Client Review
+
+<img width="662" height="318" alt="image" src="https://github.com/user-attachments/assets/aa52fb45-892c-4e45-8591-a51564a3240e" />
+
 ## Features
 
 * Select Wall, Room, Ceiling or Trimmings
