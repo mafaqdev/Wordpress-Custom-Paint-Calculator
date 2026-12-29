@@ -146,6 +146,8 @@ $(document).ready(function () {
     }
     jQuery(document).on('change', '#paint-calculator input', calculate_paint)
     jQuery(document).on('click', '#paint-calculator button', calculate_paint)
+
+});
 	
 </script>
 
